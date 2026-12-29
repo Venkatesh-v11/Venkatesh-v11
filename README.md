@@ -1,21 +1,76 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Hi%2C+I+am+Venkatesham+Tenugu;Automation+%7C+Python+%7C+Data+Analysis;Building+bots+that+log+every+run;Open+to+automation%2C+software%2C+data+and+web+roles" alt="Typing intro" />
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/venkyyy.45) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/venkatesh-tenugu-403602253) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/tenuguvenkates6) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ttenuguvenkatesh@gmail.com) 
+<p align="center">
+  <b>B.Tech in Information Technology, MLR Institute of Technology and Management, Hyderabad (2024 to 2027)</b>
+</p>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Venkatesh-v11&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Venkatesh-v11&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Venkatesh-v11&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Venkatesh-v11&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://venkatesh-v11.github.io/rpa-enterprise-suite/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live-38BDF8?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+  <a href="mailto:ttenuguvenkatesh@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/venkatesham-tenugu-403602253/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Venkatesh-v11&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About me
+
+I build automation bots, data pipelines, dashboards, and web interfaces. My focus is on writing code that is tested, documented, and easy to trace when something fails.
+
+- **Currently:** Learning Microsoft Power Automate Desktop and building bots that log every run
+- **Recent work:** Healthcare data analysis and machine learning as an AI/ML Intern at AiSPRY (360DigiTMG), Hyderabad
+- **Looking for:** Roles in RPA and automation, software engineering, data analysis, or web development
+
+## Featured projects
+
+**[RPA Operations Console](https://github.com/Venkatesh-v11/rpa-enterprise-suite)**
+A Python and SQLite dashboard that monitors bot runs. It includes a logging bridge that Power Automate flows call after each run, unit tests, and escaped output for safe display.
+
+**Garbha Analytics: IVF Outcome Prediction**
+A predictive workflow on patient data with preprocessing, feature engineering, and Power BI dashboards that present outcomes.
+
+**Medical Inventory Optimization System**
+ETL workflows that clean and combine healthcare inventory data, plus SQL queries and demand forecasting for stock planning.
+
+## Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+## Certifications
+
+- SAP Certified Back-End Developer, ABAP Cloud (September 2026)
+- Pearson MePro Level 10, CEFR C2 (March 2026)
+- Data Structures and Algorithms, Internshala (April 2026)
+- Java (Basic), HackerRank (November 2026)
+
+## GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Venkatesh-v11&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venkatesh-v11&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Venkatesh-v11&theme=tokyonight&hide_border=true" />
+</p>
+
+## Coding profiles
+
+- LeetCode: [venkat_045](https://leetcode.com/u/venkat_045/)
+- GeeksforGeeks: [247y5aipb0](https://www.geeksforgeeks.org/profile/247y5aipb0?tab=activity)
+- CodeChef: [venkat_111](https://www.codechef.com/users/venkat_111)
+
+---
+
+<p align="center"><i>Clear code, tested work, and steady learning.</i></p>
